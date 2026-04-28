@@ -145,3 +145,24 @@
 
 .text-accent { color: var(--accent); }
 .text-danger { color: var(--danger); }
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .portal-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  
+  .search-bar {
+    max-width: 100%;
+  }
+
+  .candidate-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .metrics {
+    flex-wrap: wrap;
+  }
+}

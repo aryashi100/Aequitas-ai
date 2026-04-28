@@ -216,3 +216,18 @@ body {
   justify-content: center;
   align-items: center;
 }
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding: 1rem;
+    padding-bottom: 90px; /* Space for bottom nav */
+    height: auto;
+    min-height: 100vh;
+  }
+  
+  .page-title {
+    font-size: 1.5rem;
+  }
+}

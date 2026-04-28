@@ -256,3 +256,35 @@
 }
 
 .flex { display: flex; }
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .engine-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .col-span-2 {
+    grid-column: span 1;
+  }
+  
+  .before-after-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .adversarial-arena {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .xai-breakdown {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .module-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}

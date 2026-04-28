@@ -217,3 +217,36 @@
   text-transform: uppercase;
   color: var(--text-muted);
 }
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .candidate-layout {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .file-success {
+    flex-direction: column;
+    text-align: center;
+    align-items: center !important;
+  }
+  
+  .file-info {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .file-info > div {
+    text-align: center !important;
+  }
+  
+  .job-card-header {
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+  
+  .match-score {
+    align-items: flex-start;
+  }
+}

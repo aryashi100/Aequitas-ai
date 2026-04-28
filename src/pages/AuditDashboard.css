@@ -99,3 +99,21 @@
   color: var(--primary);
   border: 1px solid rgba(99, 102, 241, 0.2);
 }
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .col-span-2 {
+    grid-column: span 1;
+  }
+  
+  .log-item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    text-align: center;
+    justify-items: center;
+  }
+}
